@@ -8,7 +8,7 @@ const App = () => {
   return (
     <div>
         <Input setName={setName}/>
-        <p>{name}</p>
+        {name!=="" && <p>`Hello, {name}!`</p>}
     </div>
   )
 }
