@@ -7,8 +7,9 @@ const App = () => {
   const [name,setName]=useState("");
   return (
     <div>
+        <p>Enter your name:</p>
         <Input setName={setName}/>
-        {name!=="" && <p>`Hello, {name}!`</p>}
+        {name!=="" && <p>Hello, {name}!</p>}
     </div>
   )
 }
