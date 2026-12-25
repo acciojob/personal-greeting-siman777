@@ -1,11 +1,14 @@
 
-import React from "react";
+import React, { useState } from "react";
 import './../styles/App.css';
+import Input from "./Input";
 
 const App = () => {
+  const [name,setName]=useState("");
   return (
     <div>
-        {/* Do not remove the main div */}
+        <Input setName={setName}/>
+        <p>{name}</p>
     </div>
   )
 }
